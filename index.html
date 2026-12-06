@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tasks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="head">
+      <h1>Tasks</h1>
+      <p class="summary" id="summary" aria-live="polite"></p>
+    </header>
+
+    <form class="composer" id="composer" autocomplete="off">
+      <input id="taskInput" type="text" placeholder="Add a task" maxlength="140" aria-label="New task">
+      <button type="submit">Add</button>
+    </form>
+
+    <nav class="filters" id="filters" aria-label="Filter tasks">
+      <button type="button" data-filter="all" class="is-active">All</button>
+      <button type="button" data-filter="active">Open</button>
+      <button type="button" data-filter="done">Done</button>
+    </nav>
+
+    <ul class="list" id="taskList"></ul>
+    <p class="empty" id="emptyState" hidden></p>
+
+    <footer class="foot">
+      <button type="button" id="clearDone">Clear completed</button>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
